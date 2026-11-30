@@ -1,5 +1,8 @@
 ---
-title: "Project title"
+title: "Plan a 2.99-point curve at week 9"
+subtitle: "STAT 344-001, one synthetic class"
+author: "Shriya Srinivasan, Shourouk Dassouki, Nikki Nasseri"
+date: "2026-11-30"
 format:
   revealjs:
     embed-resources: true
@@ -11,16 +14,32 @@ format:
 
 ## Action
 
-What should be done. Replace this sentence.
+At the end of week 9, plan on a curve of **2.99 course-percentage points**.
+
+The rule is the **1/3 quantile** of 200 draws of the required curve, seed 22. The loss charges **2** for each point of overcurve and **1** for each point of undercurve, so it picks a smaller curve than the plug-in of 3.20.
+
+The 80% goal is the B− letter cutoff. The file has no target class median.
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+The finished median is **73.01%**, so the required curve is **6.99 points**. That is the held-out score in the notebook.
+
+The partial-pooling plug-in forecasts **3.20** and misses by **3.79**. The student-mean baseline forecasts **3.14** and misses by **3.85**. The model ties the baseline.
+
+On the 200 draws, expected loss is **1.08** at 2.99 and **1.10** at 3.20. Those draws average **3.49**. They are centered on a forecast with no project or final rows in weeks 1–9.
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+**0 of the 200 draws** reached a curve of 6.99. The largest was **6.54**.
+
+Adding 2.99 points leaves the finished median at **76.0%**, which is **4.00 points** under the 80% goal. This term the action undercurves, so the double charge for overcurving does not apply. The loss of 2.99 on the finished curve is **4.00**. The plug-in's loss on the same curve is **3.79**.
+
+The week-15 final sits **11.60 points** below its forecast. At weight 0.30, that is **3.48 course points**.
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+Seeing that the final is 11.60 points harder is worth **3.48 loss points** on this class. Shifting the 2.99 curve up by those 3.48 points cuts the loss from 4.00 to 0.52, because the mistake is still an undercurve and the loss charges 1 for each point.
+
+Matching the finished curve of 6.99, instead of awarding 2.99, is worth **4.00** in the loss. The 0.03 expected-loss edge of 2.99 over 3.20 lives inside draws that never contain this final.
+
+One class, seed 600. Missing work is scored 0. The project and final category effects are 0.

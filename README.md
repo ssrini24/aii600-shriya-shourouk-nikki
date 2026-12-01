@@ -89,3 +89,11 @@ R or Python. Use the language you can explain. AI assistants are allowed. On you
 - `.github/pull_request_template.md`. The form a pull request opens with.
 - `fig/`. Plots saved from the notebook, including `fig/layers.png`.
 - `data/README.md`. The source, the file names, and the commands that publish or download the data.
+
+## Viewing the illustrated defense
+
+Download `presentation.html` and open it in a browser. It is self-contained, including the cover artwork. Use the arrow keys to navigate the five slides and press **S** for speaker notes (allow the presenter popup). The notes include the three-minute script plus suggested 3.5-minute defense questions.
+
+Edit `presentation.qmd` and `presentation.css`, then run `quarto render presentation.qmd`. The cover illustration lives in `fig/grade-curve-cover.png`. Text, the semester timeline, and the comparison chart are editable in the Quarto source. The chart uses the saved notebook's 200-draw comparison, as documented in the 2026-12-01 decisions entry.
+
+**Additional AI disclosure:** Codex assisted with this presentation's layout, Quarto conversion, speaker notes, and an AI-generated conceptual cover illustration. The illustration is decorative and does not represent data. Figures were checked against saved notebook outputs, not independently reproduced from raw data for this design update.

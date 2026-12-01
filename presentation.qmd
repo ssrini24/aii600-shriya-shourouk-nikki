@@ -1,104 +1,222 @@
 ---
-title: "Should STAT 344 get a curve?"
-subtitle: "A week-9 forecast of the final curve, in percentage points"
-author: "Shourouk Dassouki, Nikki Nasseri, Shriya Srinivasan"
+pagetitle: "Should STAT 344 get a curve?"
 format:
   revealjs:
-    embed-resources: true
-    self-contained-math: true
-    slide-number: true
+    theme: dark
     css: presentation.css
-    transition: fade
-    title-slide-attributes:
-      data-background-gradient: "linear-gradient(135deg, #1b2a41, #2f6db5)"
     width: 1280
     height: 720
+    margin: 0
+    center: false
+    transition: fade
+    controls: true
+    progress: false
+    slide-number: false
+    embed-resources: true
+    title-slide: false
 ---
 
-## Action {.smaller}
+## Should STAT 344 get a curve?
 
-::::: columns
-::: {.column width="42%"}
-<p class="big">3.1</p>
-<p class="cap">curve points to plan at the end of week 9, toward an assumed 80% median (B-minus)</p>
-:::
-::: {.column width="58%"}
-::: card
-<h4>How we get it</h4>
-<p>Simulate the final curve 1,000 times. Recommend its **33rd percentile**.</p>
+```{=html}
+<div class="deck-frame cover"><img class="cover-art" src="fig/grade-curve-cover.png" alt="Conceptual illustration: exam papers curve into translucent future pages.">
+<div class="txt" style="left:62px;top:62px;width:600px;height:38px;font-size:20px;color:#A9F1DB;font-weight:700">AII 600  /  GROUP DEFENSE</div>
+<div class="txt" style="left:57px;top:168px;width:650px;height:310px;font-size:70.6667px;color:#FFF;font-weight:700">Should<br>STAT 344<br>get a curve?</div>
+<div class="txt" style="left:65px;top:494px;width:560px;height:96px;font-size:32px;color:#BBC3D9;font-weight:400">Forecasting the final curve<br>from week 9 grades</div>
+<div class="txt" style="left:65px;top:634px;width:580px;height:65px;font-size:20px;color:#FFFFFF;font-weight:400">Shourouk Dassouki   ·   Nikki Nasseri<br>Shriya Srinivasan</div>
+</div>
+```
+
+::: notes
+Notes
+Suggested speaker: Shriya, 0:00–0:15. We ask whether an instructor can use grades available by week nine to anticipate the final curve. We test this on one synthetic class and keep the instructor responsible for the final grading decision.
+Timing: 3:00 talk plus 3:30 defense = 6:30 total. The README verifies the three-minute talk and five-slide structure. The 6:30 defense length comes from the user brief. Suggested roles: Shriya opens and covers Action, Nikki covers Reason, Shourouk covers Risk and Value. Defense prompts are distributed through the notes.
+
+
+Sources
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/README.md
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/analysis.ipynb
+Cover artwork: AI-generated conceptual illustration. Decorative, not a data plot.
 :::
 
-::: {.card .green style="margin-top:14px"}
-<h4>What changes</h4>
-<p>The instructor plans a small curve now and updates it as weeks 10 to 15 arrive.</p>
-:::
-:::
-:::::
+## Action
 
-![](fig/curve_decision.png){fig-align="center" width="80%"}
+```{=html}
+<div class="deck-frame" style="background:#11162B">
+<div class="txt" style="left:65px;top:40px;width:950px;height:70px;font-size:52px;color:#FFF;font-weight:700">Action</div>
+<div class="txt" style="left:68px;top:120px;width:1140px;height:68px;font-size:29.3333px;color:#BBC3D9;font-weight:400">Use the estimate to plan. Keep the final grading decision with the instructor</div>
+<div class="txt" style="left:1100px;top:58px;width:140px;height:35px;font-size:17.3333px;color:#B7A6FA;font-weight:700">AII 600</div>
+<div class="txt" style="left:68px;top:676px;width:1130px;height:24px;font-size:13.3333px;color:#BBC3D9;font-weight:400">Source: AII 600 team, saved analysis notebook (checked 1 December 2026)</div>
+<div class="txt" style="left:60px;top:205px;width:540px;height:160px;font-size:128px;color:#A9F1DB;font-weight:700">2.99</div>
+<div class="txt" style="left:76px;top:378px;width:460px;height:57px;font-size:37.3333px;color:#FFFFFF;font-weight:400">curve points</div>
+<div class="txt" style="left:76px;top:445px;width:540px;height:45px;font-size:26.6667px;color:#BBC3D9;font-weight:400">Optimal within the simulation</div>
+<div class="txt" style="left:838px;top:232px;width:380px;height:110px;font-size:78.6667px;color:#B7A6FA;font-weight:700">80%</div>
+<div class="txt" style="left:849px;top:348px;width:340px;height:96px;font-size:33.3333px;color:#FFFFFF;font-weight:400">assumed target<br>class median</div>
+<div class="shape" style="left:84px;top:552px;width:1097px;height:4px;background:#434966;"></div>
+<div class="shape" style="left:86px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:78px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">1</div>
+<div class="shape" style="left:163px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:155px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">2</div>
+<div class="shape" style="left:240px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:232px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">3</div>
+<div class="shape" style="left:317px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:309px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">4</div>
+<div class="shape" style="left:394px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:386px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">5</div>
+<div class="shape" style="left:471px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:463px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">6</div>
+<div class="shape" style="left:548px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:540px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">7</div>
+<div class="shape" style="left:625px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:617px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">8</div>
+<div class="shape" style="left:702px;top:542px;width:22px;height:22px;background:#A9F1DB;border-radius:50%;"></div>
+<div class="txt" style="left:694px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#A9F1DB;font-weight:400">9</div>
+<div class="shape" style="left:779px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:771px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">10</div>
+<div class="shape" style="left:856px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:848px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">11</div>
+<div class="shape" style="left:933px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:925px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">12</div>
+<div class="shape" style="left:1010px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:1002px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">13</div>
+<div class="shape" style="left:1087px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:1079px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">14</div>
+<div class="shape" style="left:1164px;top:542px;width:22px;height:22px;background:#11162B;border-radius:50%;border:2px solid #B7A6FA;"></div>
+<div class="txt" style="left:1156px;top:572px;width:48px;height:33px;font-size:17.3333px;color:#B7A6FA;font-weight:400">15</div>
+<div class="shape" style="left:697px;top:535px;width:36px;height:36px;background:transparent;border-radius:50%;border:2px solid #A9F1DB;"></div>
+<div class="txt" style="left:76px;top:619px;width:450px;height:39px;font-size:25.3333px;color:#A9F1DB;font-weight:700">Observed grades</div>
+<div class="txt" style="left:840px;top:619px;width:380px;height:39px;font-size:25.3333px;color:#B7A6FA;font-weight:700">Forecast remaining work</div>
+<div class="txt" style="left:76px;top:509px;width:200px;height:30px;font-size:16px;color:#BBC3D9;font-weight:400">WEEKS</div>
+</div>
+```
+
+::: notes
+Notes
+Suggested speaker: Shriya, 0:15–0:55 (40 seconds).
+Our action is to plan for about three extra course-percentage points under the stated assumptions. We use grades from weeks one through nine to predict the remaining work, then apply the grading rules. The two-point-nine-nine choice comes from the simulated outcomes. Eighty percent is an illustrative target, not an instructor-approved median. We would review the recommendation before assigning final grades. This experiment makes one forecast at week nine. Repeated updating is a possible extension, not something we tested.
+Defense, 3:00–3:40: Why forecast before the end? An early estimate could support planning or review sessions. We have not measured whether those interventions improve outcomes. If no early decision changes, the practical benefit could be small.
+
+
+Sources
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/analysis.ipynb — Question, Split, Simulation check, Decision. Saved output: 200 draws, seed 22, action 2.992.
+Checked default-branch files on 1 December 2026. The current presentation.qmd instead uses 1,000 draws and 3.09. This deck follows the saved notebook and the user-requested review figures.
+:::
 
 ## Reason
 
-::::: columns
-::: {.column width="48%"}
-::: card
-<h4>The loss</h4>
-<p>Overcurving costs **2x**, undercurving **1x**.</p>
-:::
+```{=html}
+<div class="deck-frame" style="background:#F4F2FA">
+<div class="txt" style="left:65px;top:40px;width:950px;height:70px;font-size:52px;color:#171C35;font-weight:700">Reason</div>
+<div class="txt" style="left:68px;top:120px;width:1140px;height:68px;font-size:29.3333px;color:#616780;font-weight:400">Every forecast was below the actual 6.99-point curve</div>
+<div class="txt" style="left:1100px;top:58px;width:140px;height:35px;font-size:17.3333px;color:#7661B4;font-weight:700">AII 600</div>
+<div class="txt" style="left:68px;top:676px;width:1130px;height:24px;font-size:13.3333px;color:#6C7085;font-weight:400">Source: AII 600 team, saved analysis notebook (checked 1 December 2026)</div>
+<div class="txt" style="left:77px;top:192px;width:500px;height:36px;font-size:20px;color:#616780;font-weight:400">Curve points</div>
+<svg class="curve-chart" role="img" aria-label="Curve predictions: plug-in 3.20, simulation-optimal 2.99, baseline 3.14, actual 6.99 points" viewBox="0 0 805 375" style="position:absolute;left:64px;top:225px;width:805px;height:375px"><line x1="30" y1="338.0" x2="789" y2="338.0" stroke="#DEDBE9"/><text x="23" y="343.0" text-anchor="end" fill="#6C7085" font-size="16">0</text><line x1="30" y1="267.0" x2="789" y2="267.0" stroke="#DEDBE9"/><text x="23" y="272.0" text-anchor="end" fill="#6C7085" font-size="16">2</text><line x1="30" y1="196.0" x2="789" y2="196.0" stroke="#DEDBE9"/><text x="23" y="201.0" text-anchor="end" fill="#6C7085" font-size="16">4</text><line x1="30" y1="125.0" x2="789" y2="125.0" stroke="#DEDBE9"/><text x="23" y="130.0" text-anchor="end" fill="#6C7085" font-size="16">6</text><line x1="30" y1="54.0" x2="789" y2="54.0" stroke="#DEDBE9"/><text x="23" y="59.0" text-anchor="end" fill="#6C7085" font-size="16">8</text><rect x="76" y="224.39999999999998" width="100" height="113.60000000000001" rx="2" fill="#B7B7D3"/><text x="126" y="211.39999999999998" text-anchor="middle" font-size="27" font-weight="700" fill="#171C35">3.20</text><text x="126" y="364" text-anchor="middle" font-size="20" fill="#171C35">Plug-in</text><rect x="265" y="231.855" width="100" height="106.14500000000001" rx="2" fill="#5D4BA3"/><text x="315" y="218.855" text-anchor="middle" font-size="27" font-weight="700" fill="#171C35">2.99</text><text x="315" y="364" text-anchor="middle" font-size="20" fill="#171C35">Simulation-optimal</text><rect x="455" y="226.53" width="100" height="111.47" rx="2" fill="#B7B7D3"/><text x="505" y="213.53" text-anchor="middle" font-size="27" font-weight="700" fill="#171C35">3.14</text><text x="505" y="364" text-anchor="middle" font-size="20" fill="#171C35">Baseline</text><rect x="644" y="89.85499999999999" width="100" height="248.145" rx="2" fill="#E98871"/><text x="694" y="76.85499999999999" text-anchor="middle" font-size="27" font-weight="700" fill="#171C35">6.99</text><text x="694" y="364" text-anchor="middle" font-size="20" fill="#171C35">Actual</text></svg>
+<div class="txt" style="left:919px;top:224px;width:300px;height:45px;font-size:30.6667px;color:#171C35;font-weight:700">The decision rule</div>
+<div class="txt" style="left:912px;top:293px;width:150px;height:75px;font-size:56px;color:#5D4BA3;font-weight:700">2×</div>
+<div class="txt" style="left:918px;top:377px;width:300px;height:40px;font-size:25.3333px;color:#171C35;font-weight:400">overcurving cost</div>
+<div class="txt" style="left:912px;top:429px;width:150px;height:75px;font-size:56px;color:#5D4BA3;font-weight:700">1×</div>
+<div class="txt" style="left:918px;top:513px;width:300px;height:40px;font-size:25.3333px;color:#171C35;font-weight:400">undercurving cost</div>
+<div class="txt" style="left:918px;top:578px;width:300px;height:75px;font-size:22.6667px;color:#5D4BA3;font-weight:700">Choose the 33rd percentile<br>of simulated curves</div>
+<div class="txt" style="left:76px;top:625px;width:820px;height:45px;font-size:21.3333px;color:#171C35;font-weight:400">Realized loss: plug-in 3.79   /   simulation-optimal 4.00   /   baseline 3.85</div>
+</div>
+```
 
-::: {.card style="margin-top:14px"}
-<h4>The best single number</h4>
-<p>Quantile 1 / (1 + 2) = the **33rd percentile**: 3.09 points. The median is 3.54.</p>
-:::
+::: notes
+Notes
+Suggested speaker: Nikki, 0:55–1:45 (50 seconds).
+We assume that adding too many points costs twice as much as adding too few. That makes the thirty-third percentile the best choice within our simulated outcomes. Keep the numbers separate: three-point-two-zero is the plug-in estimate from predicted grades. Two-point-nine-nine minimizes simulated expected loss. Three-point-one-four is the baseline. The completed synthetic class needed six-point-nine-nine points. The corresponding realized losses are three-point-seven-nine, four-point-zero-zero, and three-point-eight-five. The simulation choice did worse on this class, even though it did better under the simulation assumptions.
+Defense, 3:40–4:25: How does the model work? Combine the class pattern, assignment type and each student’s earlier performance. When a student has limited evidence, pull their estimate toward the shared pattern. Predict future assignments, apply weights and grading rules, then compute max(0, target minus class median).
+Defense, 4:25–5:10: Why one-third? With overcurving cost 2 and undercurving cost 1, the optimal quantile is 1/(1+2). These are assumed costs. A different preference changes the decision.
 
-::: {.card .green style="margin-top:14px"}
-<h4>Expected loss</h4>
-<p>**1.11** at the 33rd percentile vs **1.22** at the median, 9% lower.</p>
+
+Sources
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/analysis.ipynb — saved curve_results and loss_compare outputs. Plug-in 3.203, baseline 3.143, actual 6.990.
+Realized losses use 2×max(action−truth,0)+max(truth−action,0). Rounded values: 3.787→3.79, 6.990−2.992=3.998→4.00, 3.847→3.85.
+Plug-in is the curve from point-predicted grades, not the median of simulated curves.
 :::
-:::
-::: {.column width="52%"}
-![](fig/slide_reason.png){width="100%"}
-<p class="small">On this one held-out class the rule does **not** beat the baseline.</p>
-:::
-:::::
 
 ## Risk
 
-::::: columns
-::: {.column width="50%"}
-::: {.card .red}
-<h4>Unseen categories</h4>
-<p>No project or final scores in weeks 1 to 9. The final is overpredicted by 11.6 points.</p>
-:::
+```{=html}
+<div class="deck-frame" style="background:#11162B">
+<div class="txt" style="left:65px;top:40px;width:950px;height:70px;font-size:52px;color:#FFF;font-weight:700">Risk</div>
+<div class="txt" style="left:68px;top:120px;width:1140px;height:68px;font-size:29.3333px;color:#BBC3D9;font-weight:400">The forecast had no project or final-exam scores to learn from</div>
+<div class="txt" style="left:1100px;top:58px;width:140px;height:35px;font-size:17.3333px;color:#B7A6FA;font-weight:700">AII 600</div>
+<div class="txt" style="left:68px;top:676px;width:1130px;height:24px;font-size:13.3333px;color:#BBC3D9;font-weight:400">Source: AII 600 team, saved analysis notebook (checked 1 December 2026)</div>
+<div class="shape" style="left:71px;top:233px;width:290px;height:246px;background:#222842;"></div>
+<div class="shape" style="left:91px;top:252px;width:250px;height:14px;background:#3A4264;"></div>
+<div class="shape" style="left:95px;top:299px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:95px;top:329px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:95px;top:359px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:95px;top:389px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="txt" style="left:94px;top:400px;width:240px;height:50px;font-size:25.3333px;color:#B7A6FA;font-weight:700">PROJECT</div>
+<div class="txt" style="left:164px;top:270px;width:170px;height:140px;font-size:97.3333px;color:#B7A6FA;font-weight:700">?</div>
+<div class="shape" style="left:397px;top:233px;width:290px;height:246px;background:#222842;"></div>
+<div class="shape" style="left:417px;top:252px;width:250px;height:14px;background:#3A4264;"></div>
+<div class="shape" style="left:421px;top:299px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:421px;top:329px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:421px;top:359px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="shape" style="left:421px;top:389px;width:214px;height:3px;background:#4A5270;"></div>
+<div class="txt" style="left:420px;top:400px;width:240px;height:50px;font-size:25.3333px;color:#B7A6FA;font-weight:700">FINAL EXAM</div>
+<div class="txt" style="left:490px;top:270px;width:170px;height:140px;font-size:97.3333px;color:#B7A6FA;font-weight:700">?</div>
+<div class="txt" style="left:756px;top:237px;width:460px;height:100px;font-size:65.3333px;color:#FF977E;font-weight:700">11.6 pts</div>
+<div class="txt" style="left:767px;top:345px;width:440px;height:85px;font-size:30.6667px;color:#FFFFFF;font-weight:400">Final-exam overprediction<br>on average</div>
+<div class="txt" style="left:76px;top:511px;width:1130px;height:49px;font-size:36px;color:#FF977E;font-weight:700">2.99-point choice: 4.00 weighted points of realized loss</div>
+<div class="shape" style="left:76px;top:580px;width:1120px;height:1px;background:#3A4264;"></div>
+<div class="txt" style="left:76px;top:600px;width:330px;height:44px;font-size:33.3333px;color:#A9F1DB;font-weight:700">94% vs 80%</div>
+<div class="txt" style="left:76px;top:643px;width:475px;height:28px;font-size:18.6667px;color:#BBC3D9;font-weight:400">Assignment coverage: observed / nominal</div>
+<div class="txt" style="left:554px;top:601px;width:650px;height:39px;font-size:32px;color:#FFF;font-weight:700">One synthetic class</div>
+<div class="txt" style="left:554px;top:643px;width:650px;height:28px;font-size:20px;color:#BBC3D9;font-weight:400">No calibration for the final curve</div>
+</div>
+```
 
-::: {.card .red style="margin-top:14px"}
-<h4>Curve too small</h4>
-<p>The actual 6.99 beats all 1,000 draws (max 6.81). The simulation says 67% the plan is too small. The real chance is higher.</p>
-:::
+::: notes
+Notes
+Suggested speaker: Shourouk, 1:45–2:25 (40 seconds).
+The largest concern is the work we had not seen. There were no final-exam or project scores in training. The model overpredicted final-exam scores by eleven-point-six points on average. Our chosen curve fell short by four points. Also, ninety-four percent of assignment scores fell inside intervals designed for eighty percent. Those assignment intervals were too wide in this test. They tell us nothing reliable about curve coverage, because we have only one completed class.
+Defense, 5:10–5:55: Is the uncertainty calibrated? No. Assignment coverage and curve coverage answer different questions. We need multiple classes or semesters to evaluate whether curve intervals achieve their stated coverage. One observed curve cannot establish a reliable error probability.
 
-::: {.card .red style="margin-top:14px"}
-<h4>Limited validation</h4>
-<p>One synthetic class, one cutoff week, an assumed 80% target, missing work as zero.</p>
+
+Sources
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/analysis.ipynb — Residuals and calibration, Curve calibration limit, Limits.
+Final mean residual is actual minus forecast = −11.60. Report 11.6 points of overprediction. Realized loss of the simulation action is derived from 6.990−2.992.
+Missing work is treated as zero and excused work is omitted. Unseen categories fall back to a zero category effect.
 :::
-:::
-::: {.column width="50%"}
-![](fig/slide_risk.png){width="100%"}
-:::
-:::::
 
 ## Value
 
-::::: columns
-::: {.column width="33%"}
-<p class="big">1.11</p>
-<p class="cap">most that perfect information could save (expected loss, weighted points)</p>
+```{=html}
+<div class="deck-frame" style="background:#11162B">
+<div class="txt" style="left:65px;top:40px;width:950px;height:70px;font-size:52px;color:#FFF;font-weight:700">Value</div>
+<div class="txt" style="left:68px;top:120px;width:1140px;height:68px;font-size:29.3333px;color:#BBC3D9;font-weight:400">Changing the decision rule yields a small gain within the simulation</div>
+<div class="txt" style="left:1100px;top:58px;width:140px;height:35px;font-size:17.3333px;color:#B7A6FA;font-weight:700">AII 600</div>
+<div class="txt" style="left:68px;top:676px;width:1130px;height:24px;font-size:13.3333px;color:#BBC3D9;font-weight:400">Source: AII 600 team, saved analysis notebook (checked 1 December 2026)</div>
+<div class="txt" style="left:59px;top:221px;width:800px;height:160px;font-size:122.667px;color:#A9F1DB;font-weight:700">≈0.03</div>
+<div class="txt" style="left:77px;top:392px;width:880px;height:55px;font-size:36px;color:#FFFFFF;font-weight:400">weighted points less expected loss</div>
+<div class="txt" style="left:79px;top:497px;width:290px;height:77px;font-size:50.6667px;color:#BBC3D9;font-weight:700">1.104</div>
+<div class="txt" style="left:351px;top:501px;width:80px;height:68px;font-size:45.3333px;color:#B7A6FA;font-weight:400">−</div>
+<div class="txt" style="left:449px;top:497px;width:290px;height:77px;font-size:50.6667px;color:#BBC3D9;font-weight:700">1.078</div>
+<div class="txt" style="left:724px;top:501px;width:80px;height:68px;font-size:45.3333px;color:#B7A6FA;font-weight:400">=</div>
+<div class="txt" style="left:824px;top:497px;width:370px;height:77px;font-size:50.6667px;color:#A9F1DB;font-weight:700">0.026</div>
+<div class="txt" style="left:82px;top:578px;width:350px;height:40px;font-size:22.6667px;color:#BBC3D9;font-weight:400">Plug-in estimate</div>
+<div class="txt" style="left:452px;top:578px;width:370px;height:40px;font-size:22.6667px;color:#BBC3D9;font-weight:400">Simulation-optimal</div>
+<div class="shape" style="left:925px;top:230px;width:265px;height:185px;background:#25213F;border-radius:50%;"></div>
+<div class="txt" style="left:953px;top:282px;width:230px;height:110px;font-size:30.6667px;color:#B7A6FA;font-weight:700">Better evidence<br>comes next</div>
+<div class="txt" style="left:78px;top:635px;width:1120px;height:36px;font-size:26.6667px;color:#FF977E;font-weight:700">Value of new information: not estimated</div>
+</div>
+```
+
+::: notes
+Notes
+Suggested speaker: Shourouk, 2:25–3:00 (35 seconds).
+Within the same two hundred simulated outcomes, the optimal choice lowers expected loss from one-point-one-zero-four to one-point-zero-seven-eight. That is about zero-point-zero-three weighted points. This is a small gain from changing the decision rule. We have not estimated how much new information is worth, or whether early intervention helps students. Our next priority is evidence about finals and projects, followed by testing across more classes.
+Defense, 5:55–6:30: What is the value of information? It is the expected reduction in decision loss after receiving specified new evidence, compared with deciding now. We did not perform that analysis. The 0.026 gain compares two actions using the same information. The plug-in model’s roughly 0.059 realized advantage over baseline is another separate comparison. Neither number is a measured value of information.
+Verification: The notebook prose incorrectly labels +0.059 as a quantile-versus-median expected-loss gain. Its saved numerical table supports 1.104−1.078=0.026 for quantile versus plug-in. The current presentation.qmd reports 3.09, 1.11 versus 1.22, 0.11 and realized loss 3.90 from a different 1,000-draw setup. We use the requested 200-draw notebook results consistently. No model rerun or independent raw-data reproduction was performed.
+
+
+Sources
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/analysis.ipynb — Simulation check: loss_compare, 200 draws with seed 22.
+https://github.com/ssrini24/aii600-shriya-shourouk-nikki/blob/main/presentation.qmd — checked for conflicting figures. File blob d4450392ce03a2ef88c85f9e5f6952b50983faef.
+Saved expected losses rounded to three decimals give 0.026, which rounds to 0.03 at two decimals. This is a simulation-based comparison, not a real-world improvement guarantee.
 :::
-::: {.column width="33%"}
-<p class="big">0.11</p>
-<p class="cap">saved by the 33rd-percentile rule over the median (9%)</p>
-:::
-::: {.column width="33%"}
-<p class="big" style="color:#d1495b">3.90</p>
-<p class="cap">loss on the held-out class, so the true value of fixing the unseen-category bias is likely larger</p>
-:::
-:::::

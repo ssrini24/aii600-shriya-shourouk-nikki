@@ -42,6 +42,7 @@ res = dict(target=T, n_draws=N_DRAWS, seed=SEED, actual=actual, baseline_point=b
            exp_loss_model_point=float(loss(point, draws).mean()), exp_loss_baseline=float(loss(base, draws).mean()),
            evpi=float(loss(q, draws).mean()), grid_best=float(grid[exp_loss.argmin()]),
            p_under=float((draws > q).mean()), p_actual_beyond=float((draws >= actual).mean()))
+np.save("fig/curve_draws.npy", draws)
 json.dump(res, open("results.json", "w"), indent=1); print(json.dumps(res, indent=1))
 fig, ax = plt.subplots(1, 2, figsize=(11, 3.8))
 ax[0].hist(draws, bins=30, color="#9db8d2"); ax[0].axvline(q, color="C3", lw=2, label=f"33rd pct = {q:.2f}")

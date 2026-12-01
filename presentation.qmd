@@ -1,26 +1,104 @@
 ---
-title: "Project title"
+title: "Should STAT 344 get a curve?"
+subtitle: "A week-9 forecast of the final curve, in percentage points"
+author: "Shourouk Dassouki, Nikki Nasseri, Shriya Srinivasan"
 format:
   revealjs:
     embed-resources: true
     self-contained-math: true
     slide-number: true
+    css: presentation.css
+    transition: fade
+    title-slide-attributes:
+      data-background-gradient: "linear-gradient(135deg, #1b2a41, #2f6db5)"
     width: 1280
     height: 720
 ---
 
-## Action
+## Action {.smaller}
 
-What should be done. Replace this sentence.
+::::: columns
+::: {.column width="42%"}
+<p class="big">3.1</p>
+<p class="cap">curve points to plan at the end of week 9, toward an assumed 80% median (B-minus)</p>
+:::
+::: {.column width="58%"}
+::: card
+<h4>How we get it</h4>
+<p>Simulate the final curve 1,000 times. Recommend its **33rd percentile**.</p>
+:::
+
+::: {.card .green style="margin-top:14px"}
+<h4>What changes</h4>
+<p>The instructor plans a small curve now and updates it as weeks 10 to 15 arrive.</p>
+:::
+:::
+:::::
+
+![](fig/curve_decision.png){fig-align="center" width="80%"}
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+::::: columns
+::: {.column width="48%"}
+::: card
+<h4>The loss</h4>
+<p>Overcurving costs **2x**, undercurving **1x**.</p>
+:::
+
+::: {.card style="margin-top:14px"}
+<h4>The best single number</h4>
+<p>Quantile 1 / (1 + 2) = the **33rd percentile**: 3.09 points. The median is 3.54.</p>
+:::
+
+::: {.card .green style="margin-top:14px"}
+<h4>Expected loss</h4>
+<p>**1.11** at the 33rd percentile vs **1.22** at the median, 9% lower.</p>
+:::
+:::
+::: {.column width="52%"}
+![](fig/slide_reason.png){width="100%"}
+<p class="small">On this one held-out class the rule does **not** beat the baseline.</p>
+:::
+:::::
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+::::: columns
+::: {.column width="50%"}
+::: {.card .red}
+<h4>Unseen categories</h4>
+<p>No project or final scores in weeks 1 to 9. The final is overpredicted by 11.6 points.</p>
+:::
+
+::: {.card .red style="margin-top:14px"}
+<h4>Curve too small</h4>
+<p>The actual 6.99 beats all 1,000 draws (max 6.81). The simulation says 67% the plan is too small. The real chance is higher.</p>
+:::
+
+::: {.card .red style="margin-top:14px"}
+<h4>Limited validation</h4>
+<p>One synthetic class, one cutoff week, an assumed 80% target, missing work as zero.</p>
+:::
+:::
+::: {.column width="50%"}
+![](fig/slide_risk.png){width="100%"}
+:::
+:::::
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+::::: columns
+::: {.column width="33%"}
+<p class="big">1.11</p>
+<p class="cap">most that perfect information could save (expected loss, weighted points)</p>
+:::
+::: {.column width="33%"}
+<p class="big">0.11</p>
+<p class="cap">saved by the 33rd-percentile rule over the median (9%)</p>
+:::
+::: {.column width="33%"}
+<p class="big" style="color:#d1495b">3.90</p>
+<p class="cap">loss on the held-out class, so the true value of fixing the unseen-category bias is likely larger</p>
+:::
+:::::

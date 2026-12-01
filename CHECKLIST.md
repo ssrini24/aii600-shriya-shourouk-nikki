@@ -18,19 +18,19 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 - [x] The model as equations. Each parameter in words, and the mechanism it stands for.
 - [x] The assumptions, and the one you trust least.
-- [ ] Simulated data from the model, checked against the real data. If the fit can recover known parameters, show that it does.
+- [x] Simulated data from the model, checked against the real data. If the fit can recover known parameters, show that it does.
 
 ## 4. Uncertainty
 
-- [ ] Every prediction carries a standard error, an interval, or a predictive distribution.
-- [ ] The error is measured out of sample, and you say how it grows as the forecast moves further from the data.
+- [x] Every prediction carries a standard error, an interval, or a predictive distribution.
+- [x] The error is measured out of sample, and you say how it grows as the forecast moves further from the data.
 - [x] Residuals plotted against time or against the prediction, and a statement of whether the error looks like noise or like bias.
 
 ## 5. Decision
 
-- [ ] An explicit rule from the prediction to the action, and why the loss picks that rule.
+- [x] An explicit rule from the prediction to the action, and why the loss picks that rule.
 - [x] How the action changes when the main inputs change.
-- [ ] What a better model or more data would be worth, in the units of the loss.
+- [x] What a better model or more data would be worth, in the units of the loss.
 
 ## 6. Evaluation
 
@@ -44,16 +44,16 @@ Tick every line that the pushed `main` covers. A line you cannot tick needs one 
 
 ## 7. Communicate
 
-- [ ] `presentation.html` is a title slide plus the action, the reason, the risk with a number, and the value of being less wrong. It was rendered from `presentation.qmd` after the last edit to that file.
+- [x] `presentation.html` is a title slide plus the action, the reason, the risk with a number, and the value of being less wrong. It was rendered from `presentation.qmd` after the last edit to that file.
 - [ ] The key effects are in plain language and in real units.
-- [ ] The limits: where the model should not be trusted, what was assumed, and what you would do with more time or data.
+- [x] The limits: where the model should not be trusted, what was assumed, and what you would do with more time or data.
 
 ## Repository
 
 - [x] Names and GitHub usernames are in `README.md`.
 - [ ] A group reached `main` through pull requests, and each request names a `decisions.md` entry.
 - [x] `requirements.txt` pins the packages, and `.python-version` is the interpreter that ran the notebook. An R project uses `renv.lock` instead, which records the R version.
-- [ ] The `data` release holds the data files, or `data/README.md` gives the command that downloads them from the source. Each file has a SHA-256 there, and the notebook checks it. The notebook on `main` was run from the top and committed with its outputs. Secrets and fitted weights are not in git.
+- [x] The `data` release holds the data files, or `data/README.md` gives the command that downloads them from the source. Each file has a SHA-256 there, and the notebook checks it. The notebook on `main` was run from the top and committed with its outputs. Secrets and fitted weights are not in git.
 - [x] The split entry in `decisions.md` records the cutoff date, or the seed and the fraction.
 
 ## Disclosure

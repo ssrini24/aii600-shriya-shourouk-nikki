@@ -1,17 +1,12 @@
-.reveal { font-family: "Helvetica Neue", Arial, sans-serif; color: #1b2a41; }
-.reveal h1, .reveal h2 { color: #1b2a41; font-weight: 800; text-transform: none; }
-.reveal h2 { border-left: 12px solid #2f6db5; padding-left: 18px; margin-bottom: 28px; }
-.reveal .slide-number { color: #2f6db5; }
-.title-slide { background: linear-gradient(135deg,#1b2a41 0%,#2f6db5 100%); }
-#title-slide h1, #title-slide .subtitle, #title-slide .author { color: #fff !important; }
-#title-slide h1 { font-size: 2.2em; }
-.big { font-size: 4.2em; font-weight: 800; color: #2f6db5; line-height: 1; margin: 0; }
-.cap { font-size: .6em; color: #5b6770; margin-top: 4px; }
-.card { background: #f2f6fb; border-radius: 14px; padding: 18px 26px; border-top: 6px solid #2f6db5; }
-.card.red { border-top-color: #d1495b; background: #fdf1f2; }
-.card.green { border-top-color: #2e9e6b; background: #eef8f3; }
-.card h4 { margin: 0 0 6px 0; font-size: .8em; color: #1b2a41; }
-.card p { margin: 0; font-size: .62em; line-height: 1.35; }
-.reveal .columns { align-items: center; }
-.small { font-size: .62em; }
-.reveal .title-slide, .reveal .title-slide * { color: #fff !important; }
+/* Approved illustrated defense design. All body text and charts remain editable in QMD. */
+.reveal { font-family: Arial, sans-serif; background: #11162b; }
+.reveal .slides { text-align: left; }
+.reveal .slides > section { padding: 0 !important; height: 720px; }
+.reveal .slides > section > h2 { display: none; }
+.deck-frame { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+.deck-frame .txt { position: absolute; box-sizing: border-box; margin: 0; padding: 8px 10px; line-height: 1.2; font-family: Arial, sans-serif; text-align: left; }
+.deck-frame .shape { position: absolute; box-sizing: border-box; }
+.deck-frame svg { font-family: Arial, sans-serif; }
+.reveal .cover-art { position: absolute; inset: 0; width: 1280px; height: 720px; max-width: none; max-height: none; margin: 0; object-fit: cover; }
+.reveal .controls { color: #b7a6fa; bottom: 0; right: 0; transform: scale(.6); transform-origin: bottom right; }
+@media print { .reveal .slides > section { height: 720px !important; } }

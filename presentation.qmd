@@ -1,5 +1,7 @@
 ---
-title: "Project title"
+title: "Should STAT 344 get a curve?"
+subtitle: "A week-9 forecast of the final curve, in percentage points"
+author: "Shourouk Dassouki, Nikki Nasseri, Shriya Srinivasan"
 format:
   revealjs:
     embed-resources: true
@@ -11,16 +13,41 @@ format:
 
 ## Action
 
-What should be done. Replace this sentence.
+**Plan a 3.1-point curve** at the end of week 9, toward an 80% class median (B-minus, an assumed target).
+
+- Rule: simulate the final curve many times, then recommend its **33rd percentile**.
+- Same model, shifted down on purpose, because overcurving costs more than undercurving.
+- Recompute as weeks 10 to 15 arrive.
+
+![](fig/curve_decision.png){fig-align="center" width="85%"}
 
 ## Reason
 
-Why, in the decision maker's units. The held-out score in `analysis.ipynb` has to agree with this slide.
+Loss: **2 x** the points over-curved, **1 x** the points under-curved.
+
+- With that loss, the best single number is the quantile at 1 / (1 + 2) = **33rd percentile** of the simulated curve.
+- Simulation (1,000 draws, seed 600): 33rd percentile = **3.09 points**. The median is 3.54.
+- Expected loss: **1.11** at the 33rd percentile vs **1.22** at the median (9% lower).
+
+| Held-out loss at the actual 6.99-point curve | Curve | Loss |
+|---|---|---|
+| Student-mean baseline | 3.14 | 3.85 |
+| Partial-pooling model (point) | 3.20 | 3.79 |
+| 33rd percentile rule | 3.09 | 3.90 |
+
+On the one held-out class the rule does **not** beat the baseline. All three under-curve by about 3.8 points.
 
 ## Risk
 
-The main risk of the action: a probability or a cost, not the held-out score.
+- **Unseen categories.** Projects and the final have no scores in weeks 1 to 9. The model overpredicts the final by 11.6 points, so the class median is too high and the curve too small.
+- **Under-curving is likely.** The actual curve (6.99) is above every one of the 1,000 simulated draws (maximum 6.81). The simulated range is too narrow.
+- **Chance of a shortfall.** The simulation says 67% that the recommended curve is too small. The real chance is higher.
+- **Limited validation.** One synthetic class, one cutoff week, an assumed 80% target and missing work counted as zero.
 
 ## Value
 
-What it is worth to be less wrong, in the units of the loss.
+What is perfect information worth, in the units of the loss?
+
+- With the final curve known, the loss is 0. Without it, the expected loss at the 33rd percentile is **1.11 weighted points**. That is the most better information can save.
+- The rule itself saves **0.11** points (9%) over recommending the median.
+- That saving only holds if the simulation is right. On the held-out class the loss was **3.90**, so the value of fixing the unseen-category bias is probably larger than 1.11.
